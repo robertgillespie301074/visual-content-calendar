@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claude Cowork Workshop — Final Deck</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #111827;
+      --text: #f9fafb;
+      --muted: #cbd5e1;
+      --accent: #2563eb;
+      --accent2: #14b8a6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #1f2937, #0b1020 55%);
+      color: var(--text);
+    }
+    .deck {
+      width: min(1200px, 94vw);
+      margin: 2rem auto;
+      position: relative;
+    }
+    .slide {
+      display: none;
+      min-height: 72vh;
+      background: linear-gradient(165deg, rgba(17,24,39,.95), rgba(2,6,23,.95));
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 18px;
+      padding: 2.4rem 2.6rem;
+      box-shadow: 0 18px 50px rgba(0,0,0,.35);
+    }
+    .slide.active { display: block; }
+    .kicker {
+      color: var(--accent2);
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      font-size: .78rem;
+      margin-bottom: .6rem;
+      font-weight: 700;
+    }
+    h1, h2 { margin: 0 0 .9rem; line-height: 1.15; }
+    h1 { font-size: clamp(2rem, 5vw, 3.4rem); }
+    h2 { font-size: clamp(1.6rem, 4vw, 2.6rem); }
+    p, li { color: var(--muted); font-size: 1.1rem; line-height: 1.45; }
+    ul, ol { margin: .6rem 0 0 1.2rem; }
+    .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+    .panel {
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 12px;
+      padding: 1rem;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(37,99,235,.2);
+      color: #bfdbfe;
+      border: 1px solid rgba(59,130,246,.45);
+      border-radius: 999px;
+      padding: .25rem .7rem;
+      font-size: .8rem;
+      margin-right: .45rem;
+      margin-bottom: .45rem;
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 1rem;
+      gap: 1rem;
+    }
+    button {
+      background: var(--accent);
+      color: white;
+      border: none;
+      border-radius: 9px;
+      padding: .7rem 1rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    button:disabled { opacity: .45; cursor: not-allowed; }
+    .counter { color: var(--muted); font-weight: 600; }
+    .hint { margin-top: .6rem; font-size: .9rem; color: #94a3b8; }
+    @media (max-width: 840px) {
+      .slide { padding: 1.3rem; min-height: 76vh; }
+      p, li { font-size: 1rem; }
+      .cols { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="deck">
+
+    <section class="slide active"><div class="kicker">Slide 1</div><h1>Claude Cowork Workshop</h1><p>From prompts to systems.</p><div><span class="badge">Projects</span><span class="badge">Skills</span><span class="badge">Automation</span></div></section>
+    <section class="slide"><div class="kicker">Slide 2</div><h2>Why Now: AI Is Accelerating</h2><ul><li>AI now handles longer, multi-step tasks.</li><li>Marketing execution is increasingly delegatable.</li><li>Advantage now comes from systems, not one-off prompts.</li></ul></section>
+    <section class="slide"><div class="kicker">Slide 3</div><h2>The Shift in 2026</h2><ul><li>2025: prompt quality.</li><li>2026: context + memory + workflows.</li><li>10/80/10: brief → execute → review.</li></ul></section>
+    <section class="slide"><div class="kicker">Slide 4</div><h2>Chat vs Cowork</h2><div class="cols"><div class="panel"><h3>Chat</h3><ul><li>Thinking partner</li><li>Mainly text outputs</li><li>One-off sessions</li></ul></div><div class="panel"><h3>Cowork</h3><ul><li>Doing partner</li><li>Real deliverable files</li><li>Persistent project context</li></ul></div></div></section>
+    <section class="slide"><div class="kicker">Slide 5</div><h2>What Cowork Does</h2><ul><li>Reads and writes local files.</li><li>Generates .docx/.xlsx/.pptx outputs.</li><li>Uses connectors, memory, and schedules.</li></ul></section>
+    <section class="slide"><div class="kicker">Slide 6</div><h2>Ecosystem Map</h2><p><span class="badge">Projects</span><span class="badge">Skills</span><span class="badge">Plugins</span><span class="badge">Commands</span><span class="badge">Connectors</span></p><p>Five layers working together to compound output quality.</p></section>
+    <section class="slide"><div class="kicker">Slide 7</div><h2>Setup Checklist</h2><ol><li>Open Claude Desktop and switch to Cowork.</li><li>Select working folder.</li><li>Enable Memory + Skills.</li><li>Tool access: load when needed.</li></ol></section>
+    <section class="slide"><div class="kicker">Slide 8</div><h2>First Wow Exercise</h2><p><strong>Prompt:</strong> Audit Downloads, group by file type, suggest archive/delete. Do not delete anything.</p><p>Run for 5 minutes, then debrief.</p></section>
+    <section class="slide"><div class="kicker">Slide 9</div><h2>Folder Structure</h2><p><span class="badge">About Me</span><span class="badge">Projects</span><span class="badge">Templates</span><span class="badge">Claude Outputs</span></p></section>
+    <section class="slide"><div class="kicker">Slide 10</div><h2>Two Core Files</h2><ul><li><strong>about-me.md</strong> — role, audience, priorities.</li><li><strong>anti-ai-style.md</strong> — banned phrases and style guardrails.</li></ul></section>
+    <section class="slide"><div class="kicker">Slide 11</div><h2>Outcome-First Prompting</h2><p><strong>Formula:</strong> Context + End State + Constraints.</p><p>Ask for a specific deliverable, audience fit, and save location.</p></section>
+    <section class="slide"><div class="kicker">Slide 12</div><h2>Projects: The Container Layer</h2><p>Projects are where context compounds across sessions.</p></section>
+    <section class="slide"><div class="kicker">Slide 13</div><h2>What a Project Includes</h2><ul><li>Folder</li><li>Instructions</li><li>Scoped memory</li><li>Scheduled tasks</li><li>Task history</li></ul></section>
+    <section class="slide"><div class="kicker">Slide 14</div><h2>Project ≠ Project Instructions</h2><div class="cols"><div class="panel"><h3>Project</h3><p>Whole workspace container.</p></div><div class="panel"><h3>Project Instructions</h3><p>Short context field inside the project.</p></div></div></section>
+    <section class="slide"><div class="kicker">Slide 15</div><h2>Why Projects Matter</h2><ul><li>Less re-briefing.</li><li>Better output quality over time.</li><li>Clear separation between clients/workflows.</li></ul></section>
+    <section class="slide"><div class="kicker">Slide 16</div><h2>6-Step Project Setup</h2><ol><li>Create project</li><li>Structure folder</li><li>Add instructions</li><li>Connect tools</li><li>Schedule work</li><li>Run first task</li></ol></section>
+    <section class="slide"><div class="kicker">Slide 17</div><h2>Day-One Init Prompt</h2><p>“Read all files in this project and summarize what this workspace is for and which rules to follow.”</p></section>
+    <section class="slide"><div class="kicker">Slide 18</div><h2>Four Instruction Layers</h2><p><span class="badge">Global Instructions</span><span class="badge">Project Instructions</span><span class="badge">CLAUDE.md</span><span class="badge">Skills</span></p></section>
+    <section class="slide"><div class="kicker">Slide 19</div><h2>Solo vs Agency</h2><ul><li><strong>Solo:</strong> file pointers may live in Global.</li><li><strong>Agency:</strong> keep Global universal; put pointers per project.</li></ul></section>
+    <section class="slide"><div class="kicker">Slide 20</div><h2>Rule of Thumb</h2><ul><li>Universal = Global</li><li>Project-specific = Project Instructions</li><li>Deep context = CLAUDE.md</li><li>Process logic = Skills</li></ul></section>
+    <section class="slide"><div class="kicker">Slide 21</div><h2>Skills Overview</h2><ul><li>Reusable SOP workflows.</li><li>Auto-trigger based on task match.</li><li>Higher speed and consistency.</li></ul></section>
+    <section class="slide"><div class="kicker">Slide 22</div><h2>Skills Exercise</h2><p>Turn your documented weekly task into a reusable <strong>SKILL.md</strong> with inputs, steps, outputs, and QA checks.</p></section>
+    <section class="slide"><div class="kicker">Slide 23</div><h2>Plugins & Commands</h2><ul><li>Plugins package capabilities.</li><li>Commands are fast manual triggers.</li><li>Skills can run automatically.</li></ul></section>
+    <section class="slide"><div class="kicker">Slide 24</div><h2>Connectors</h2><p>Connect Gmail, Drive, Notion, Slack, Calendar and run cross-tool workflows from one prompt.</p></section>
+    <section class="slide"><div class="kicker">Slide 25</div><h2>Scheduled Tasks</h2><ul><li>Use <code>/schedule</code> for recurring automation.</li><li>Example: Monday briefing + weekly reporting.</li><li>Requirement: app open, machine awake.</li></ul></section>
+    <section class="slide"><div class="kicker">Slide 26</div><h2>Capstone: Bring Your Own Task</h2><ol><li>Pick one repetitive workflow.</li><li>Run in a Project.</li><li>Improve brief once.</li><li>Convert to Skill.</li></ol></section>
+    <section class="slide"><div class="kicker">Slide 27</div><h2>Optional: Excel + PowerPoint</h2><p>Analyze campaign data and generate a draft performance deck in one flow.</p></section>
+    <section class="slide"><div class="kicker">Slide 28</div><h2>Optional: Web Scraping</h2><p>Use Apify via plain-English requests to collect structured lead/research data.</p></section>
+    <section class="slide"><div class="kicker">Slide 29</div><h2>Optional: Claude Code</h2><p>The power layer for advanced custom automation after Cowork fundamentals are in place.</p></section>
+    <section class="slide"><div class="kicker">Slide 30</div><h2>Next 7 Days</h2><ul><li>Build folder structure</li><li>Create 2 core files</li><li>Launch 1 project</li><li>Create 1 skill</li><li>Set 1 scheduled task</li></ul><p><strong>Close:</strong> Don’t build more prompts. Build compounding systems.</p></section>
+
+    <div class="nav">
+      <button id="prev">← Previous</button>
+      <div class="counter" id="counter">1 / 30</div>
+      <button id="next">Next →</button>
+    </div>
+    <div class="hint">Tip: use ← and → arrow keys to navigate.</div>
+  </main>
+
+  <script>
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    const prevBtn = document.getElementById('prev');
+    const nextBtn = document.getElementById('next');
+    const counter = document.getElementById('counter');
+    let i = 0;
+
+    function render() {
+      slides.forEach((s, idx) => s.classList.toggle('active', idx === i));
+      counter.textContent = `${i + 1} / ${slides.length}`;
+      prevBtn.disabled = i === 0;
+      nextBtn.disabled = i === slides.length - 1;
+    }
+    prevBtn.onclick = () => { if (i > 0) { i--; render(); } };
+    nextBtn.onclick = () => { if (i < slides.length - 1) { i++; render(); } };
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === 'PageDown') nextBtn.click();
+      if (e.key === 'ArrowLeft' || e.key === 'PageUp') prevBtn.click();
+    });
+    render();
+  </script>
+</body>
+</html>
