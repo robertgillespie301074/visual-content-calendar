@@ -1,0 +1,8 @@
+Final deck files are available at repository root:
+
+- Claude-Cowork-Workshop-Final-Deck.html  (open this in your browser)
+- Claude-Cowork-Workshop-Final-Deck.md    (source content)
+
+If you're in this environment, full paths are:
+- /workspace/visual-content-calendar/Claude-Cowork-Workshop-Final-Deck.html
+- /workspace/visual-content-calendar/Claude-Cowork-Workshop-Final-Deck.md
